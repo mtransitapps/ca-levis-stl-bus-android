@@ -43,7 +43,6 @@
 242,'242','St-Rédempteur / Juvénat','7E4082',49712,3
 245,'245','St-Rédempteur / Lévis Centre','7E4082',49715,3
 311,'311','Breakeyville / Juvénat','7E4082',50579,3
-319,'319','Breakeyville / ESLE','7E4082',50587,3
 325,'325','St-Nicolas - Villieu / Lévis Centre','7E4082',50614,3
 345,'345','St-Romuald / Lévis Centre','7E4082',50676,3
 350,'350','Lévis Centre / Charny','FF7800',50702,3
@@ -53,7 +52,6 @@
 380,'380','Lévis Centre / St-Jean-Chrysostome','FF7800',50795,3
 381,'381','Breakeyville / Juvénat','7E4082',50796,3
 385,'385','St-Jean-Chrysostome / Lévis Centre','7E4082',50800,3
-399,'399','St-Jean-Chrysostome / ESLE','7E4082',50835,3
 10011,'11A','Lévis Centre / Lauzon','0091B3',48673,3
 50023,'23E','St-Nicolas - Village / Ste-Foy Centre','FFA400',49700,3
 50024,'24E','St-Rédempteur / Ste-Foy Centre','FFA400',49731,3
@@ -61,8 +59,6 @@
 50036,'36E','Charny / Ste-Foy Centre','FFA400',50754,3
 50037,'37E','St-Jean-Chrysostome / Ste-Foy Centre','FFA400',50785,3
 50038,'38E','St-Jean-Chrysostome / Ste-Foy Centre','FFA400',50816,3
-50042,'42E','Lévis Centre / Cégep Garneau','FFA400',51591,3
-50043,'43E','PRB Des Rivières / Cégep Garneau','FFA400',51622,3
 12000001,'L1','Lévisien 1','4EA685',2405,3
 12000002,'L2','Lévisien 2','1E4289',2406,3
 12000003,'L3','Lévisien 3','1E4289',2407,3
